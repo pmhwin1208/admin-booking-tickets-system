@@ -1,0 +1,9 @@
+/* Custom Styles */
+.hidden-section {
+    display: none;
+}
+
+.active-nav {
+    background-color: #1f2937;
+    border-left: 4px solid #3b82f6;
+}
